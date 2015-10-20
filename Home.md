@@ -29,7 +29,18 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 
 　例) 持続 Cookie 認証の認証レベル → ○、持続Cookie認証の認証レベル → ×
 
-* 既存のものと表現の統一すること
+* 既存の訳と統一すること(※リスト作成中)
 
-　例) ユーザ → ユーザー、下さい → ください
-
+　例) ユーザ → ユーザー
+|原文の英語|訂正が必要な用語|訂正後の用語|
+----|----|----
+|user|ユーザ|ユーザー|
+|server|サーバ|サーバー|
+|assertion|アサーション|表明|
+|federation|フェデレーション|連携|
+|request|リクエスト|要求|
+|response|レスポンス|応答|
+|privilage||権限|
+|entitlement|||
+||全て|すべて|
+||下さい|ください|
