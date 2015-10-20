@@ -2,6 +2,12 @@
 
 OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビルドまたはデプロイの方法を公開しています。
 
+### ライセンス
+
+Common Development and Distribution License (CDDL) v1.0 に従う範囲であれば、自由に使用することができます。詳細に関してはOpenAMのlegal/CDDLv1.0.txtを参照下さい。
+
+### バグや改善要望について
+
 以下をご存知の方はプルリクエストしていただくか、ktamura.biz.80@gmail.comまでご連絡いただけると助かります。
 
 * 誤字や脱字がある
