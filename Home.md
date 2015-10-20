@@ -32,7 +32,8 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 * 既存の訳と統一すること(※リスト作成中)
 
 　例) ユーザ → ユーザー
-|原文の英語|訂正が必要な用語|訂正後の用語|
+
+|原文の英語|訂正が必要な訳|訂正後の訳|
 ----|----|----
 |user|ユーザ|ユーザー|
 |server|サーバ|サーバー|
@@ -40,7 +41,10 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |federation|フェデレーション|連携|
 |request|リクエスト|要求|
 |response|レスポンス|応答|
-|privilage||権限|
-|entitlement|||
+|privilege|特権、権利|権限|
+|entitlement|エンタイトルメント|資格|
+|credential|クレデンシャル|資格情報|
 ||全て|すべて|
 ||下さい|ください|
+
+※「連携」を「フェデレーション」に訂正するなどのように、どこかのバージョンで一斉に見直しをかけるかもしれません(抽象的な「連携」よりも「フェデレーション」を用いる方が適切と思われるため)。
