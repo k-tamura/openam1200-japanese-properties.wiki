@@ -11,6 +11,7 @@ OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビ
 以下の修正は含めていません。
 * OPENAM-5473：Messages on REST STS instance page are JSON format and not localized
 * OPENAM-5568：Script validation error message is partially localized
+* OPENAM-5710：XUI and policy editor cannot be fully localized 
 
 ### ライセンス
 
