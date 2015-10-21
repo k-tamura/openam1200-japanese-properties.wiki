@@ -5,13 +5,13 @@ OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビ
 ### 日本語化に関連する問題
 
 また、この修正は、以下の問題の対策も含んでいます。
-* OPENAM-5509：Policy editor cannot be localized 
-* OPENAM-6979：Temporary solution: Change the session service to always return a response in English (OPENAM-4022 Redirect loop between OpenAM and J2EE agentの暫定対策)
+* OPENAM-5509：ポリシーエディタが多言語対応できていない 
+* OPENAM-6979：OpenAMとJ2EEエージェント間で発生するリダイレクトループに対する暫定対策)
 
 以下の修正は含めていません。
-* OPENAM-5473：Messages on REST STS instance page are JSON format and not localized
-* OPENAM-5568：Script validation error message is partially localized
-* OPENAM-5710：XUI and policy editor cannot be fully localized 
+* OPENAM-5473：REST STSインスタンスページで表示されるのメッセージが、常にJSON形式で英語になっている
+* OPENAM-5568：スクリプトの検証エラーメッセージが部分的にしか多言語対応されていない
+* OPENAM-5710：XUIとポリシーエディタが完全には多言語対応できていない 
 
 ### ライセンス
 
