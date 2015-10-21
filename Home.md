@@ -1,8 +1,16 @@
 ### 概要
 
-OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビルドまたはデプロイの方法を公開しています。また、この修正は、以下の問題の対策も含んでいます。
+OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビルドまたはデプロイの方法を公開しています。
+
+### 日本語化に関連する問題
+
+また、この修正は、以下の問題の対策も含んでいます。
 * OPENAM-5509：Policy editor cannot be localized 
 * OPENAM-6979：Temporary solution: Change the session service to always return a response in English (OPENAM-4022 Redirect loop between OpenAM and J2EE agentの暫定対策)
+
+以下の修正は含めていません。
+* OPENAM-5473：Messages on REST STS instance page are JSON format and not localized
+* OPENAM-5568：Script validation error message is partially localized
 
 ### ライセンス
 
