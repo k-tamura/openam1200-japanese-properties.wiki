@@ -55,6 +55,8 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 ----|----|----
 |user|ユーザ|ユーザー|
 |server|サーバ|サーバー|
+|header|ヘッダ|ヘッダー|
+|footer|ヘッダ|フッター|
 |filter|フィルター|フィルタ|
 |provider|プロバイダー|プロバイダ|
 |parameter|パラメーター|パラメータ|
