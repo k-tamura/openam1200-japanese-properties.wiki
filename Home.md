@@ -60,11 +60,12 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |user|ユーザ|ユーザー|
 |server|サーバ|サーバー|
 |header|ヘッダ|ヘッダー|
-|footer|ヘッダ|フッター|
+|footer|フッタ|フッター|
 |filter|フィルター|フィルタ|
 |provider|プロバイダー|プロバイダ|
 |parameter|パラメーター|パラメータ|
 |proxy|プロキシー|プロキシ|
+|entry|エントリー|エントリ|
 |assertion|アサーション|表明|
 |federation|フェデレーション|連携|
 |request|リクエスト|要求|
