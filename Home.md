@@ -66,6 +66,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |parameter|パラメーター|パラメータ|
 |proxy|プロキシー|プロキシ|
 |entry|エントリー|エントリ|
+|failover|フェールオーバー|フェイルオーバー|
 |assertion|アサーション|表明|
 |federation|フェデレーション|連携|
 |request|リクエスト|要求|
