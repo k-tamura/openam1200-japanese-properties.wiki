@@ -72,6 +72,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |provider|プロバイダー|プロバイダ|
 |parameter|パラメーター|パラメータ|
 |proxy|プロキシー|プロキシ|
+|property|プロパティ|プロパティー|
 |primary/seconary|プライマリー/セカンダリー|プライマリ/セカンダリ|
 |entry|エントリー|エントリ|
 |failover|フェールオーバー|フェイルオーバー|
