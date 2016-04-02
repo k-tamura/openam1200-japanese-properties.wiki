@@ -84,6 +84,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |request|リクエスト|要求|
 |response|レスポンス|応答|
 |privilege|特権、権利|権限|
+|principal|プリンシパル|主体|
 |entitlement|エンタイトルメント|資格|
 |credential|クレデンシャル|資格情報|
 |deployment|展開、デプロイ|配備|
