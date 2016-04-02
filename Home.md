@@ -86,7 +86,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |privilege|特権、権利|権限|
 |entitlement|エンタイトルメント|資格|
 |credential|クレデンシャル|資格情報|
-|deployment|展開|配備|
+|deployment|展開、デプロイ|配備|
 ||全て|すべて|
 ||下さい|ください|
 ||（）(全角小かっこ)|()(半角小かっこ)|
