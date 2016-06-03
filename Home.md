@@ -4,7 +4,7 @@ OpenAM 12.0.0を日本語化するファイル(properties、xml、json)と、ビ
 
 ### スクリーンショット
 
-![Policy Editor](https://raw.githubusercontent.com/k-tamura/openam1200-japanese-properties/master/images/PolicyEditor.png)
+![Policy Editor](wiki/images/PolicyEditor.png)
 
 ### 日本語化に関連する問題
 
