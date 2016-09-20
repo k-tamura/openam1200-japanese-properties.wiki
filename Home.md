@@ -79,6 +79,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 |primary/secondary|プライマリー/セカンダリー|プライマリ/セカンダリ|
 |entry|エントリー|エントリ|
 |fail over|フェールオーバー|フェイルオーバー|
+|connection|コネクション|表明|
 |assertion|アサーション|表明|
 |federation|フェデレーション|連携|
 |request|リクエスト|要求|
