@@ -30,7 +30,7 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 
 ### バグや改善要望について
 
-以下をご存知の方はプルリクエストやIsuue登録していただくか、ktamura.biz.80@gmail.comまでご連絡いただけると助かります。
+以下をご存知の方はプルリクエストやIssue登録していただくか、ktamura.biz.80@gmail.comまでご連絡いただけると助かります。
 
 * 誤字や脱字がある
 * 翻訳が誤っている
